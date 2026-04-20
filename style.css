@@ -1,0 +1,44 @@
+#main{
+    border: 1px solid crimson;
+    padding: 10px;
+    background-color: teal;
+    position: relative;
+}
+#mySec{
+    width: 100%;
+    height: 150px;
+    background-color: blanchedalmond;
+}
+button{
+    background-color:darkorange;
+    color: black;
+    padding: 5px;
+    border-color: black;
+    border-radius: 15px;
+    border-left: 10px;
+    padding-right: 10px;
+    position: absolute;
+    bottom: 5px;
+    left: 40%;
+    right: 40%;
+
+}
+h3{
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;}
+
+    #quote{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+    }
+    body{
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+    @media (min-width: 750px){
+        body{
+            margin-left: 25%;
+            margin-right: 25%;
+        }
+    }
